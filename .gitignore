@@ -1,0 +1,40 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+htpasswd
+.htpasswd
+
+# TLS certificates & private keys
+certs/*
+!certs/.gitkeep
+*.pem
+*.key
+*.crt
+*.csr
+*.p12
+
+# Synthetic FHIR data bundles & loader state
+data/*.json
+data/*.ndjson
+data/.*.state
+!data/.gitkeep
+
+# PostgreSQL database dumps & temporary snapshots
+backups/*.dump
+backups/*.sql
+backups/*.sql.gz
+backups/*.tmp
+!backups/.gitkeep
+
+# Synthea local build artifacts
+synthea-with-dependencies.jar
+output/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+__pycache__/
+*.pyc
