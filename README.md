@@ -2,6 +2,11 @@
 
 A clean, self-hosted reference architecture for running **HAPI FHIR R4 JPA Server** backed by **PostgreSQL 16**, protected behind an **Nginx TLS & HTTP Basic Auth reverse proxy**, and equipped with tooling for ordered **Synthea R4 synthetic dataset ingestion** and fast **PostgreSQL snapshot backup/restore**.
 
+> **⚡ 1-Click AWS EC2 Option (Skip the 45-Minute Synthea Ingestion)**
+> Want a pre-loaded HAPI FHIR R4 instance with **1,180 Synthea patients**, PostgreSQL 16, and Nginx HTTPS/Basic Auth ready in under 2 minutes?
+> - **Launch Community AMI (`us-east-1`):** [Launch `ami-0a68b6d2cd4b27fd7` on AWS EC2](https://console.aws.amazon.com/ec2/home?region=us-east-1#LaunchInstances:ami=ami-0a68b6d2cd4b27fd7) *(Recommended: `t3.large`, open ports `22` & `443`)*
+> - **Trial & Licensing:** Includes a **14-day free trial** out of the box. Continue afterwards with a BYOL subscription at [mebaytech.com](https://mebaytech.com).
+
 ---
 
 ## Architecture
@@ -197,6 +202,14 @@ Once you have loaded a baseline synthetic cohort into HAPI FHIR, create a compre
 
 ---
 
-## Managed AWS AMI Option
+## Pre-Built AWS Community AMI Option
 
-For teams that prefer not to manage server provisioning, automated first-boot synthetic dataset loading, memory auto-tuning, and managed HTTPS setup on their own infrastructure, **MebayTech** offers a turn-key, pre-configured HAPI FHIR R4 AWS Marketplace AMI ready to launch in minutes — learn more at [https://mebaytech.com](https://mebaytech.com).
+For teams that prefer not to spend ~45 minutes provisioning servers and ingesting synthetic patient bundles manually, **MebayTech** maintains a turn-key **AWS EC2 Community AMI** pre-loaded with **1,180 Synthea R4 patients**, automated first-boot credential generation, and Let's Encrypt CLI tooling:
+
+- **Region & AMI ID:** `us-east-1` — `ami-0a68b6d2cd4b27fd7`
+- **1-Click Launch:** [Launch on AWS EC2 Console](https://console.aws.amazon.com/ec2/home?region=us-east-1#LaunchInstances:ami=ami-0a68b6d2cd4b27fd7) (`t3.large` recommended, inbound ports `22` and `443`)
+- **Free Trial & Licensing:** Starts immediately with a **14-day free trial**; after the trial period, activate a BYOL subscription key from [mebaytech.com](https://mebaytech.com).
+
+## License & Attribution
+
+This repository is provided under the **MIT License**. HAPI FHIR and Synthea are open-source projects licensed under the **Apache License 2.0**.
